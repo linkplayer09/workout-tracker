@@ -6,6 +6,7 @@ import { useEffect } from "react";
 export default function BlogScrollReset() {
   const pathname = usePathname();
 
+  
   useEffect(() => {
     if (!pathname.startsWith("/blog")) return;
 
